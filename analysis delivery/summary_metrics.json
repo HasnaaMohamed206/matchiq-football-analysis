@@ -1,0 +1,39 @@
+{
+  "match": "clasico_tv_1310_1340",
+  "frames_with_players": 149,
+  "ball_frames_raw": 6,
+  "ball_frames_after_outlier_filter": 6,
+  "ball_frames_after_short_interpolation": 6,
+  "team_samples": {
+    "team_0": 698,
+    "team_1": 860
+  },
+  "avg_position_nodes": {
+    "team_0": 11,
+    "team_1": 11
+  },
+  "possession": {
+    "total_possession_frames": 6,
+    "team_0_frames": 0,
+    "team_1_frames": 6,
+    "team_0_pct": 0.0,
+    "team_1_pct": 100.0,
+    "momentum_bins": [
+      {
+        "minute": 0,
+        "frames": 1,
+        "t0_balance": null
+      },
+      {
+        "minute": 1,
+        "frames": 5,
+        "t0_balance": -100.0
+      },
+      {
+        "minute": 2,
+        "frames": 0,
+        "t0_balance": null
+      }
+    ]
+  }
+}
